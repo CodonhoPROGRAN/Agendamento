@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento de Clientes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      font-weight: bold;
+      border: none;
+      margin-top: 15px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Agendamento Online</h2>
+    <form action="https://formsubmit.co/pedrohcodonho@gmail.com" method="POST">
+      <!-- Substitua SEUEMAILAQUI pelo seu e-mail -->
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://codonhoprogran.github.io/site-Agendamento2.0/obrigado.html">
+
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="telefone">Telefone/WhatsApp:</label>
+      <input type="text" id="telefone" name="telefone" required>
+
+      <label for="servico">Serviço desejado:</label>
+      <select id="servico" name="Serviço" required>
+        <option value="">Selecione</option>
+        <option value="Consulta">Manicure e pedicure</option>
+        <option value="Corte de cabelo">Podóloga</option>
+        <option value="Manutenção">Manutenção de silios</option>
+      </select>
+
+      <label for="data">Data:</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="hora">Horário:</label>
+      <input type="time" id="hora" name="hora" required>
+
+      <button type="submit">Agendar</button>
+    </form>
+    <div class="footer">© 2025 Seu Negócio</div>
+  </div>
+</body>
+</html>
